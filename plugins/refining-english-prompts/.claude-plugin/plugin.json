@@ -1,0 +1,8 @@
+{
+  "name": "refining-english-prompts",
+  "description": "Proofreads your English prompts before they are sent, explaining each correction in Japanese",
+  "version": "1.0.0",
+  "author": {
+    "name": "bluegrass"
+  }
+}
