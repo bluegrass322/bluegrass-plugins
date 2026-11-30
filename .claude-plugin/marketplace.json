@@ -9,7 +9,11 @@
       "name": "document-creation",
       "source": "./plugins/document-creation",
       "description": "Plugin for creating document"
+    },
+    {
+      "name": "refining-english-prompts",
+      "source": "./plugins/refining-english-prompts",
+      "description": "Plugin for proofreading English prompts"
     }
   ]
 }
-
