@@ -13,7 +13,7 @@
     {
       "name": "refining-english-prompts",
       "source": "./plugins/refining-english-prompts",
-      "description": "Plugin for proofreading English prompts"
+      "description": "Mod for proofreading English prompts and replacing them with the corrected version"
     },
     {
       "name": "token-fog",

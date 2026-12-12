@@ -1,15 +1,5 @@
 {
-  "hooks": {
-    "UserPromptSubmit": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "mise exec -- python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/english_proofreader.py\"",
-            "timeout": 180
-          }
-        ]
-      }
-    ]
-  }
+  "modules": [
+    "./refining-english-prompts.ts"
+  ]
 }
