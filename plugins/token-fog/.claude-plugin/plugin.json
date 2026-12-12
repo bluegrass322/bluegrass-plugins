@@ -1,0 +1,8 @@
+{
+  "name": "token-fog",
+  "description": "Shows context window usage above the prompt as fog density, from Clear to Dense Fog. Built to learn mod authoring, based on Anthropic's token-weather mod.",
+  "version": "1.0.0",
+  "author": {
+    "name": "bluegrass"
+  }
+}
