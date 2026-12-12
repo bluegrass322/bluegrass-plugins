@@ -1,7 +1,7 @@
 {
   "name": "refining-english-prompts",
-  "description": "Proofreads your English prompts before they are sent, explaining each correction in Japanese",
-  "version": "1.0.0",
+  "description": "Proofreads your English prompts and, once you confirm in a dialog, sends the corrected prompt in place of the original, explaining each correction in Japanese",
+  "version": "2.0.0",
   "author": {
     "name": "bluegrass"
   }
