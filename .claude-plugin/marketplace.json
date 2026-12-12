@@ -14,6 +14,11 @@
       "name": "refining-english-prompts",
       "source": "./plugins/refining-english-prompts",
       "description": "Plugin for proofreading English prompts"
+    },
+    {
+      "name": "token-fog",
+      "source": "./plugins/token-fog",
+      "description": "Plugin for showing context window usage as fog density"
     }
   ]
 }
